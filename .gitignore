@@ -1,0 +1,28 @@
+# 节点凭据与运行数据（绝不入库）
+nodes.json
+nodes_*.json
+*_raw.json
+apk_nodes.json
+data/
+runtime/
+*.log
+
+# 内核与打包产物
+core/
+*.exe
+*.msi
+*.dll
+_build/
+_dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统 / 临时
+Thumbs.db
+.DS_Store
+*.tmp
